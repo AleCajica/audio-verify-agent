@@ -1,0 +1,1 @@
+"""Deterministic tool layer. No LLM, no network, no side effects beyond artifacts."""
