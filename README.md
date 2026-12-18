@@ -105,7 +105,7 @@ runs/ # per-run artifacts (gitignored)
 python -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev]"
-pytest -v
+pytest -v```
 
 Design principles
 - Errors are data. Tools return {"status": "error", "reason": "..."}, never raise. The agent must be able to react to failures.
