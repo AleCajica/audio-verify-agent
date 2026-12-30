@@ -105,9 +105,10 @@ runs/ # per-run artifacts (gitignored)
 python -m venv .venv
 source .venv/bin/activate
 pip install -e ".[dev]"
-pytest -v```
+pytest -v
+```
 
-Design principles
+## Design principles
 - Errors are data. Tools return {"status": "error", "reason": "..."}, never raise. The agent must be able to react to failures.
 - No judgment in tools. Tools measure and report. The agent decides.
 - Thresholds live in the contract, not hidden in code. The agent needs them to reason.
